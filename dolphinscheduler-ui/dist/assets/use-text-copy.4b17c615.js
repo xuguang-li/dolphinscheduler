@@ -1,0 +1,1 @@
+import{u as c,by as t}from"./index.4ef8be49.js";import{u}from"./use-message.a5b88718.js";function n(){const{t:s}=c(),o=u();return{copy:e=>{t.copy(e)&&o.success(s("project.dag.copy_success"))}}}export{n as u};
